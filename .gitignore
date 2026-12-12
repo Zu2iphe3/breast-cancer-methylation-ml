@@ -1,0 +1,41 @@
+# Research data and the dissertation PDF are not published
+/data/*
+!/data/README.md
+/deferred/
+*.csv
+!/config/*.json
+*.tsv
+*.txt
+*.parquet
+*.npy
+*.zip
+*.gz
+*.pdf
+
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+
+# Python, notebooks, models
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+.ipynb_checkpoints/
+*.joblib
+*.pkl
+*.h5
+outputs/
+models/
+
+# OS and editor
+.DS_Store
+Thumbs.db
+~$*
+*.tmp

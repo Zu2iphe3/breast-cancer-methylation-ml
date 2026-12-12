@@ -1,0 +1,11 @@
+{
+  "methylation_csv": "../../data/raw/objective1/methylation_beta.csv",
+  "clinical_csv": "../../data/raw/objective1/clinical_subtypes.csv",
+  "output_dir": "../../outputs/objective1/revised-run-001",
+  "features": 3720,
+  "seed": 42,
+  "test_size": 0.2,
+  "cv_folds": 5,
+  "input_preprocessing": "unimputed",
+  "primary_tumour_verified": false
+}
